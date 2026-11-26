@@ -17,3 +17,10 @@
 !/constrained_motion/
 /constrained_motion/*
 !/constrained_motion/constrained_motion_lab.html
+
+# Godot web builds (one un-ignore per sim)
+!/godot_type_simaltion/
+/godot_type_simaltion/*
+!/godot_type_simaltion/web/
+/godot_type_simaltion/web/*
+!/godot_type_simaltion/web/galton_board/
